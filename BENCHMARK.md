@@ -33,3 +33,22 @@ CPU, RAM, tempo trascorso, token, velocità e tempo al primo token; alla conclus
 Il pacchetto StarSol originale è stato costruito prima di questa modifica. Sorgenti aggiornati separatamente.
 
 Scheda: https://www.shidulab.org/SofficiWare-ShiduLab/Jay-I.html#benchmark-starsol
+
+## Secondo collaudo — modello già caricato (24 dicembre 2026)
+
+Stessa configurazione e temperatura 0,7; prompt diverso e conversazione proseguita. Tempo di caricamento riportato dall'HUD: 0,0 s.
+
+| Misura | Primo collaudo | Secondo collaudo |
+|---|---:|---:|
+| Tempo totale | 9m 38s | 6m 52s |
+| Tempo motore | 9m 38s | 6m 51s |
+| Caricamento | 2m 47s | 0,0 s |
+| Primo token | 3m 04s | 14,0 s |
+| Token in ingresso | 157 | 288 |
+| Token generati | 1.172 | 1.105 |
+| Velocità generativa | 2,97 tok/s | 2,78 tok/s |
+| RAM (lettura a risposta completata) | 97% | 57% |
+| RAM libera (lettura a risposta completata) | 0,3 GB | 6,8 GB |
+| CPU (lettura istantanea) | 7,9% | 7,2% |
+
+L'assenza del caricamento riduce l'attesa iniziale; la velocità di generazione rimane intorno a 3 tok/s. La RAM mostrata dopo la risposta non è il picco durante l'inferenza, né dimostra che il modello resti residente a quel momento. Prompt differenti: confronto descrittivo, non benchmark controllato. Prestazioni quotidiane ancora insufficienti su questo PC.
