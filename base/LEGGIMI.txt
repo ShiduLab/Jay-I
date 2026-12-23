@@ -1,0 +1,2 @@
+Jai I - Chiavetta ShiduLab
+Windows x64, Python 3.10+ e Ollama compatibile gia installati sul PC. Estrarre la cartella su USB exFAT da 8 GB minimo, 16 consigliati. Doppio click AVVIA.bat. Al primo avvio scarica e verifica 5,63 GB di modello direttamente sulla chiavetta; poi funziona offline. Nessun runtime incluso. CTRL+C prima di espellere.

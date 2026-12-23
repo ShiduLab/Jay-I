@@ -10,7 +10,7 @@ Jay I (Gei Ai) è la chat locale della chiavetta ShiduLab, per Windows x64.
 |---|---|---|
 | Python e Ollama | Già installati sul PC ospitante | Portatili, inclusi nella chiavetta |
 | Qwen 3.5 9B Q4_K_M | 5,63 GB | Incluso |
-| Pacchetto | Versione separata non ancora pubblicata | 5,74 GB, costruito; download completo non ancora pubblicato |
+| Pacchetto | [Scarica Jai I (22 KB)](https://github.com/ShiduLab/Jay-I/releases/download/jai-i-1.0-win64/Jai-I-Win64.zip), modello da 5,63 GB scaricato al primo avvio | 5,74 GB, caricamento della release in corso |
 | Chiavetta | 8 GB minimo, 16 consigliati | 8 GB minimo, 16 consigliati |
 
 **FilosoVia:** un utensutile nato per Josta, condiviso affinché ognuno possa percorrere il proprio sentiero, con il proprio metodo e i propri tempi.
