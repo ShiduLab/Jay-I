@@ -26,3 +26,7 @@ python prepara-jay-i.py D:\JayI E:\JayI
 Sostituire i percorsi con quelli effettivi. La cartella di destinazione non deve esistere. Il preparatore verifica i pesi prima e dopo la copia ed esclude cronologia e log. Avviare AVVIA.bat e accedere a http://localhost:3333. La porta 11435 è dedicata al motore locale. Attendere il caricamento del modello, terminare l'applicazione prima di espellere la USB. La chat è accessibile anche in LAN, senza autenticazione: solo reti fidate; non pubblicare la porta 3333.
 
 Il preparatore non scarica componenti e non crea una prima installazione da zero. L'inferenza non richiede Internet. Le risposte vanno verificate.
+
+
+## Jay I Standalone - SL 1.0
+[Sorgente originale ShiduLab e licenza](standalone/README.md) - uso non commerciale gratuito, accordo separato per monetizzazione. Vedi [SL 1.0](standalone/LICENSE.txt).

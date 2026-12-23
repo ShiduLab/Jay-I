@@ -1,0 +1,2 @@
+JAY I | ShiduLab | SL 1.0
+Windows 10/11 x64. Avvia AVVIA.bat; nessun download necessario. La variante AVVIA-CON-CACHE-PC.bat mantiene la copia dei pesi nel disco ospitante (%LOCALAPPDATA%\\ShiduLab\\Jay-I\\models). Il motore incluso è CPU-only. Chat e dati rimangono nella cartella Shared. CTRL+C per arrestare i processi prima di estrarre la USB. Uso commerciale del codice: accordo separato con ShiduLab; vedasi LICENSE.txt. Le componenti di terzi conservano le proprie licenze.

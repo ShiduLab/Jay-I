@@ -1,0 +1,22 @@
+SHIDULAB LICENSE — SL 1.0
+Licenza di utilizzo non commerciale e accordo commerciale separato
+Copyright © 2026 Joseph "Josta" Seu — ShiduLab
+https://www.shidulab.org/
+
+1. Ambito. Questa licenza si applica al codice originale Jay I espressamente contrassegnato come SL 1.0, nella misura dei diritti detenuti dal titolare. Non si applica a motori, modelli, runtime, font o altre componenti di terzi, distribuiti alle rispettive condizioni. Non disciplina né rivendica i contenuti dell'utente generati mediante il programma.
+
+2. Concessione. Il titolare concede, gratuitamente, una licenza non esclusiva, mondiale e non trasferibile salvo quanto previsto per la condivisione, per utilizzare, esaminare, riprodurre, modificare e condividere il codice e le sue modifiche per finalità non commerciali, personali, didattiche e di ricerca non commerciale.
+
+3. Condivisione. La distribuzione gratuita del codice e delle versioni modificate è permessa se si includono questa licenza integrale, l'indicazione di paternità originaria, le pertinenti licenze di terzi e una chiara indicazione delle modifiche apportate. Le modifiche al codice SL 1.0 distribuite a terzi devono essere rese disponibili con la medesima licenza, senza imporre ulteriori restrizioni ai diritti qui concessi.
+
+4. Utilizzo commerciale. La vendita, la rivendita, la sublicenza a pagamento, l'offerta del software come servizio a pagamento, l'inclusione in prodotti o servizi commercializzati e altre forme di monetizzazione diretta del software o delle sue versioni derivate richiedono un distinto accordo scritto con il titolare. Il compenso, gli eventuali canoni o royalties, la durata e l'ambito dell'autorizzazione saranno concordati per iscritto prima dell'utilizzo commerciale. Non sorge alcun diritto commerciale in assenza di tale accordo. Il semplice utilizzo personale del programma per creare propri contenuti non rende tali contenuti soggetti a questa licenza.
+
+5. Marchi. La licenza non concede il diritto di usare denominazioni, logo o marchio ShiduLab in modo da suggerire affiliazione, approvazione o carattere ufficiale di una distribuzione non autorizzata. La corretta attribuzione prevista dalla sezione 3 resta consentita.
+
+6. Garanzie. Il software è fornito nello stato in cui si trova, senza garanzie espresse o implicite, nei limiti consentiti dalla legge applicabile. Nulla esclude responsabilità o diritti inderogabili per legge. L'utilizzatore resta responsabile della verifica dei risultati.
+
+7. Cessazione. Il mancato rispetto delle condizioni fa cessare i diritti concessi da questa licenza, senza pregiudizio per eventuali diritti inderogabili, restando fermi i diritti attribuiti dalle licenze autonome delle componenti di terzi.
+
+8. Contatti commerciali. Richieste di licenza commerciale e accordi di compenso: contattare il titolare tramite i recapiti pubblicati su https://www.shidulab.org/.
+
+SL 1.0 è una licenza source available non commerciale, non una licenza open source approvata dall'OSI.
