@@ -1,5 +1,7 @@
 # Jay I — SL 1.0
 
+![Jay I, chiavetta ShiduLab](../Jay-I-cover-viola.webp)
+
 Edizione Standalone per Windows x64, con interfaccia e server locale originali ShiduLab.
 La licenza del codice è [ShiduLab License SL 1.0](LICENSE.txt): uso personale e condivisione non commerciale gratuiti; per monetizzare il software occorre un accordo commerciale. Le componenti di terzi mantengono le proprie licenze (vedi [avvisi](THIRD-PARTY.txt)).
 
