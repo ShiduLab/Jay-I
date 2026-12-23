@@ -11,12 +11,25 @@ PORT=int(os.environ.get('JAY_CHAT_PORT','3333'))
 UP='http://'+os.environ.get('OLLAMA_HOST','127.0.0.1:11435').removeprefix('http://')
 LOCK=threading.Lock()
 LIMIT=16*1024*1024
+CPU_LOCK=threading.Lock()
+CPU_LAST=None
+def cpu_percent():
+    global CPU_LAST
+    idle=ctypes.c_ulonglong();kernel=ctypes.c_ulonglong();user=ctypes.c_ulonglong()
+    try:
+        if not ctypes.windll.kernel32.GetSystemTimes(ctypes.byref(idle),ctypes.byref(kernel),ctypes.byref(user)):return None
+        now=(idle.value,kernel.value+user.value)
+        with CPU_LOCK:
+            old=CPU_LAST;CPU_LAST=now
+        if old is None or now[1]<=old[1]:return None
+        return round(max(0,min(100,100*(1-(now[0]-old[0])/(now[1]-old[1])))),1)
+    except Exception:return None
 def stats():
     class Mem(ctypes.Structure):
         _fields_=[('size',ctypes.c_ulong),('load',ctypes.c_ulong),('total',ctypes.c_ulonglong),('avail',ctypes.c_ulonglong),('totalpage',ctypes.c_ulonglong),('availpage',ctypes.c_ulonglong),('totalv',ctypes.c_ulonglong),('availv',ctypes.c_ulonglong),('avex',ctypes.c_ulonglong)]
     m=Mem();m.size=ctypes.sizeof(Mem)
-    try: ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m));return {'ram':m.load,'free_gib':round(m.avail/2**30,1),'threads':os.cpu_count()}
-    except Exception:return {'threads':os.cpu_count()}
+    try: ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m));return {'ram':m.load,'free_gib':round(m.avail/2**30,1),'threads':os.cpu_count(),'cpu':cpu_percent()}
+    except Exception:return {'threads':os.cpu_count(),'cpu':cpu_percent()}
 def docx_text(raw):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         f=z.getinfo('word/document.xml')
@@ -71,10 +84,12 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_response(200);self.send_header('Content-Type','application/x-ndjson');self.send_header('Cache-Control','no-store');self.end_headers()
                 try:
                     for line in response:self.wfile.write(line);self.wfile.flush()
-                except (BrokenPipeError,ConnectionResetError):pass
+                except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):pass
         except (ValueError,KeyError,TypeError,zipfile.BadZipFile) as e:self.err(e)
-        except (BrokenPipeError,ConnectionResetError):pass
-        except Exception as e:self.err(e,502)
+        except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):pass
+        except Exception as e:
+            try:self.err(e,502)
+            except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):pass
     def log_message(self,*args):pass
 if __name__=='__main__':
     print(f'Jay I ShiduLab | http://127.0.0.1:{PORT}',flush=True)

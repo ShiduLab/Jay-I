@@ -38,3 +38,5 @@ Il preparatore non scarica componenti e non crea una prima installazione da zero
 
 ## Jay I Standalone - SL 1.0
 [Sorgente originale ShiduLab e licenza](standalone/README.md) - uso non commerciale gratuito, accordo separato per monetizzazione. Vedi [SL 1.0](standalone/LICENSE.txt).
+
+[Primo benchmark reale Jay I StarSol — 23 dicembre 2026](BENCHMARK.md)
