@@ -1,10 +1,10 @@
 # Jay I
+
+![Jay I, chiavetta ShiduLab](Jay-I-cover-viola.webp)
 ## AI sbrigliata su USB
 **ShiduLab · SofficiWare · FrugoTutto** — 23 dicembre 2026
 
 Jay I (Gei Ai) è la variante Windows x64 allestita nei Laboratori Shidu da una chiavetta exFAT da 8 GB. Motore Ollama CPU, Python portatile, chat web e modello Qwen 3.5 9B Q4_K_M. Non è un sistema operativo avviabile e non è un nuovo modello addestrato da ShiduLab.
-
-![Jay I, chiavetta ShiduLab](Jay-I-cover-viola.webp)
 
 Dossier: [PDF](Jay-I-Report.pdf) · [DOCX](Jay-I-Report.docx) · [SofficiWare](https://www.shidulab.org/SofficiWare-ShiduLab/Jay-I.html).
 
