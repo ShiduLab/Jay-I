@@ -58,7 +58,7 @@ env=os.environ.copy()
 env.update(OLLAMA_MODELS=str(modeldir),OLLAMA_HOST=f'127.0.0.1:{port}',OLLAMA_NO_CLOUD='1',OLLAMA_CONTEXT_LENGTH='4096',OLLAMA_KEEP_ALIVE='5m',OLLAMA_NOPRUNE='1',OLLAMA_NUM_PARALLEL='1',OLLAMA_MAX_LOADED_MODELS='1',CUDA_VISIBLE_DEVICES='-1',OLLAMA_VULKAN='0',HOME=str(runtime),USERPROFILE=str(runtime),TEMP=str(temp),TMP=str(temp),JAY_CHAT_PORT=str(chat),PYTHONUTF8='1')
 ep=cp=None
 try:
-    with (shared/'logs'/'engine.log').open('w',encoding='utf-8') as log:
+    with (shared/'logs'/'engine.log').open('a',encoding='utf-8') as log:
         ep=subprocess.Popen([str(engine),'serve'],cwd=str(engine.parent),env=env,stdout=log,stderr=subprocess.STDOUT)
         u=f'http://127.0.0.1:{port}'
         tags=json.loads(await_url(u+'/api/tags',ep))
